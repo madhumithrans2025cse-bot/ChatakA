@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: aliceblue;
+
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background-color: #022d59;
+            color: white;
+            padding: 15px 20px;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .home-section {
+            background: linear-gradient(to bottom, #0a0f9c, #080d85, #05086a, #02044a);
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+            padding-bottom: 100px;
+        }
+
+        nav a {
+            padding: 10px;
+            text-decoration: none;
+            color: aliceblue;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #1abc9c;
+        }
+
+        .section-count {
+            padding: 80px 0px 0px 60px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 60px;
+            font-weight: 700;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>ChatakA</h1>
+
+        <nav>
+            <a href="D:\Hack Ex\Projects\BarberShop\Index.html">Home</a>
+            <a href="D:\Hack Ex\Projects\BarberShop\customer.html">Customer</a>
+            <a href="#">Owner</a>
+        </nav>
+    </header>
+
+    <section class="home-section">
+        <div class="section-count">
+            7
+        </div>
+    </section>
+</body>
+
+</html>\
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barber Shop - Customer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #022d59;
+    color: white;
+    padding: 15px 20px;
+}
+
+/* Main Layout */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Waiting Count */
+.count {
+    font-size: 60px;
+    text-align: center;
+    font-weight: bold;
+    color: #022d59;
+}
+
+/* Form */
+input, select, button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #022d59;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1abc9c;
+}
+
+/* Booking List */
+.list {
+    margin-top: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.item {
+    background: #eef3f7;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ChatakA Barber</h1>
+</header>
+
+<div class="container">
+
+    <!-- Waiting Count -->
+    <div class="card">
+        <h2>Customers Waiting</h2>
+        <div class="count" id="count">0</div>
+    </div>
+
+    <!-- Booking Form -->
+    <div class="card">
+        <h2>Book Slot</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="tel" id="phone" placeholder="Phone Number">
+
+        <select id="service">
+            <option value="45">Haircut (45 min)</option>
+            <option value="15">Shaving (15 min)</option>
+            <option value="55">Haircut + Shaving (55 min)</option>
+        </select>
+
+        <button onclick="bookSlot()">Book Now</button>
+    </div>
+
+    <!-- Booking List -->
+    <div class="card">
+        <h2>Today's Bookings</h2>
+        <div class="list" id="list"></div>
+    </div>
+
+</div>
+
+<script>
+let count = 0;
+let currentTime = 9 * 60; // shop opens at 9:00 AM
+
+function formatTime(minutes) {
+    let h = Math.floor(minutes / 60);
+    let m = minutes % 60;
+    let ampm = h >= 12 ? "PM" : "AM";
+
+    h = h % 12 || 12;
+    return h + ":" + (m < 10 ? "0" + m : m) + " " + ampm;
+}
+
+function bookSlot() {
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let service = document.getElementById("service");
+
+    if (name === "" || phone === "") {
+        alert("Please fill all details");
+        return;
+    }
+
+    let duration = parseInt(service.value);
+    let serviceName = service.options[service.selectedIndex].text;
+
+    let startTime = currentTime;
+    let endTime = currentTime + duration;
+
+    currentTime = endTime;
+
+    // Increase count
+    count++;
+    document.getElementById("count").innerText = count;
+
+    // Add to list
+    let div = document.createElement("div");
+    div.className = "item";
+    div.innerHTML = `
+        <b>${name}</b><br>
+        ${serviceName}<br>
+        ${formatTime(startTime)} - ${formatTime(endTime)}
+    `;
+
+    document.getElementById("list").appendChild(div);
+
+    // Clear form
+    document.getElementById("name").value = "";
+    document.getElementById("phone").value = "";
+}
+</script>
+
+</body>
+</html>

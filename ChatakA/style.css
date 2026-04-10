@@ -1,0 +1,87 @@
+.booking-section {
+    width: 80%;
+    margin: 40px auto;
+    background: #2c3e50;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.date-box {
+    background: #1abc9c33;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    color: #00e6ff;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 95%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: none;
+    background: #34495e;
+    color: white;
+}
+
+/* Services */
+.services {
+    display: flex;
+    gap: 20px;
+    margin: 15px 0;
+}
+
+.service {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    border: 2px solid #3b4b5f;
+    cursor: pointer;
+}
+
+.service.active {
+    background: #00c6ff;
+    color: black;
+}
+
+/* Duration Box */
+.duration-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #223344;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.duration-box span {
+    color: #00e6ff;
+    font-size: 22px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.confirm {
+    flex: 3;
+    background: #00c6ff;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cancel {
+    flex: 1;
+    background: #556;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}

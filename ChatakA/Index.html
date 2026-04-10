@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatakA</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Playfair+Display:wght@600;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: aliceblue;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background-color: #022d59;
+            color: white;
+            padding: 15px 20px;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav a {
+            padding: 10px;
+            text-decoration: none;
+            color: aliceblue;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #1abc9c;
+        }
+
+        /* Home Section */
+        .home-section {
+            background: linear-gradient(to bottom, #0a0f9c, #080d85, #05086a, #02044a);
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+            padding-bottom: 100px;
+        }
+
+        /* Right logo image */
+        .hero-image img {
+            width: 300px;
+            height: auto;
+        }
+
+        #logo {
+            padding: 80px 0px 0px 60px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 60px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .home-headline {
+            padding: 0px 65px;
+            font-size: 45px;
+            font-weight: 800;
+            font-family: 'Playfair Display', serif;
+            color: yellow;
+        }
+
+        /* Paragraph Section */
+        #index-para {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            color: #333;
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* Footer */
+        .footer {
+            background: #022d59;
+            color: white;
+            margin-top: 50px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: center;
+            /* 🔥 centered layout */
+            gap: 100px;
+            /* 🔥 equal spacing */
+            flex-wrap: wrap;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-section {
+            min-width: 220px;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 15px;
+        }
+
+        .footer-section p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .footer-section a {
+            display: block;
+            text-decoration: none;
+            color: #ddd;
+            margin-bottom: 8px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #1abc9c;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>ChatakA</h1>
+
+        <nav>
+            <a href="D:\Hack Ex\Projects\BarberShop\Index.html">Home</a>
+            <a href="D:\Hack Ex\Projects\BarberShop\customer.html">Customer</a>
+            <a href="#">Owner</a>
+        </nav>
+    </header>
+
+    <section class="home-section">
+        <div id="logo">
+            ChatakA
+        </div>
+
+        <div class="home-headline">
+            Don't waste your time <br>
+            like Chataka bird
+        </div>
+    </section>
+
+
+    <section>
+        <div id="index-para">
+            <p>
+                Skip the long waiting lines and take control of your time with our easy-to-use barber slot booking
+                platform. Instead of spending valuable minutes sitting in a crowded shop, you can now book your
+                preferred time, select your favorite barber, and choose the services you need—all in just a few clicks.
+                Our system ensures that your appointment is reserved, so you can walk in at the right time and get
+                started without any unnecessary delays.
+                <br><br>
+                We believe your time is important, and our goal is to help you make the most of it. Whether you have a
+                busy schedule or simply want a more organized grooming experience, our platform provides a smooth and
+                hassle-free solution. No more uncertainty, no more waiting—just a smart, efficient way to stay
+                well-groomed. Enjoy convenience, save time, and experience a modern approach to barber shop visits.
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>ChatakA</h3>
+                <p>Smart barber slot booking platform to save your time and avoid waiting.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">Home</a>
+                <a href="#">Customer</a>
+                <a href="#">Owner</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: hackex@gmail.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Developed by HackEx</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
